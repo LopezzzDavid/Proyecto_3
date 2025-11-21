@@ -1,0 +1,19 @@
+{
+    "precision": 0.6413043478260869,
+    "num_clases": 10,
+    "embedding_dim": 1024,
+    "modelo_mediapipe": "mobilenet_v3_small.tflite",
+    "clases": [
+        "analizador_de_espectro",
+        "analizador_de_red",
+        "motor_monofasico",
+        "fuente_de_alimentaci\u00f3n_regulable",
+        "generador_de_se\u00f1ales",
+        "multimetro_digital",
+        "osciloscopio",
+        "pinza_amperimetrica",
+        "puntas_de_osciloscopio",
+        "tarjeta_raspberri_pi_3"
+    ],
+    "framework": "MediaPipe Image Embedder + Random Forest"
+}
